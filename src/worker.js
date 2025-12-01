@@ -1,5 +1,5 @@
 
-// importScripts('heavy.js');
+importScripts('heavy.js');
 
 
 
@@ -13,8 +13,8 @@ onmessage = function (event) {
   
   //processData('asdasd');
 
-  //const processedData = processData(event.data);
-  //postMessage(processedData);
+  const processedData = processData(event.data);
+  postMessage(processedData);
 
   
 
